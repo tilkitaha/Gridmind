@@ -6,7 +6,7 @@ from app.core import baseline_forecast, dispatch
 app = FastAPI(
     title="GridMind",
     version="0.1.0",
-    description="AI energy autopilot for homes, batteries, EVs and prosumers.",
+    description="Legacy API scaffold of the GridMind project; not the research controller.",
 )
 
 

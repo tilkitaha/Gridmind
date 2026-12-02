@@ -1,6 +1,6 @@
 # GridMind Lab: the thesis workbench
 
-GridMind Lab is the desktop application the team uses to run the Polish day-ahead study: it simulates every agent on any battery, runs the live paper test, turns trading results into an investment case, re-runs every thesis experiment, and exports the thesis figures. It runs on one computer (Windows, PySide6) and reads this repository; its own code is kept outside the repository. Only results come back here: the live ledger in `results/live_paper_trading/`, the price-file hashes in `data/polish/live/provenance.json`, and the figures in `docs/thesis_figures/`.
+GridMind Lab is the desktop application the team uses to run the Polish day-ahead study: it simulates every agent on any battery, runs the live paper test, turns trading results into an investment case, re-runs every thesis experiment, and exports the thesis figures. It runs on Windows with PySide6, uses the research code of this repository, and its code is in [lab/](../lab/README.md). What it writes into the repository: the live ledger in `results/live_paper_trading/`, the price-file hashes in `data/polish/live/provenance.json`, published results in `results/` and the figures in `docs/thesis_figures/`. Downloaded prices and its own outputs stay on the computer and are ignored by git.
 
 ![GridMind Lab, Simulation lab on 30 June 2026](images/gridmind_lab/overview_window.png)
 
@@ -101,11 +101,11 @@ The five PPO checkpoints retrained from scratch have the same SHA-256 as those r
 
 ## Thesis figures
 
-`docs/thesis_figures/` holds the figures (PNG, and PDF where the figure carries no raw price series), one LaTeX block per figure and `all_figures.tex`; `reproduction_table.tex` is the table above. Learning agents appear for June 2026 and for the live test only. The 30 June 2026 figure is kept as PNG only, because its vector PDF would carry that day's prices exactly; the PDF can be exported locally in Chart studio.
+`docs/thesis_figures/` holds the figures (PNG, and PDF where the figure carries no raw price series), one LaTeX block per figure and `all_figures.tex`; `reproduction_table.tex` is the table above. Learning agents appear for June 2026 and for the live test only. Figures that show a price curve, such as the realized and forecast prices of one day, are not in the repository, because the ENTSO-E day-ahead prices may not be redistributed (see [ENTSO-E data use](ENTSOE_DATA_USE.md)); they are exported locally in Chart studio for the report.
 
 ## Data and license
 
-ENTSO-E day-ahead prices (12.1.D) are not on ENTSO-E's list of data for free re-use, so they are never committed: not as files, not in tables, not in the public reports. The repository keeps their SHA-256 hashes, and anyone with an ENTSO-E token can download the same days and check them with `scripts/verify_polish_data.py`. Figures that show price curves appear in the thesis with their source line.
+ENTSO-E day-ahead prices (12.1.D) are not on ENTSO-E's list of data for free re-use, so they are never committed: not as files, not in tables, not in figures, screenshots or public reports. The price charts in three of the screenshots above are therefore covered. The repository keeps the SHA-256 hashes of the price files, and anyone with an ENTSO-E token can download the same days and check them with `scripts/verify_polish_data.py`. The full rules: [ENTSO-E data use](ENTSOE_DATA_USE.md).
 
 ## Limits
 

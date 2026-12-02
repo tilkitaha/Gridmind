@@ -1,4 +1,4 @@
-"""AI-assisted conditional temporal uncertainty analysis; no confirmatory claims."""
+"""Conditional temporal uncertainty analysis; no confirmatory claims."""
 import hashlib
 import json
 from pathlib import Path

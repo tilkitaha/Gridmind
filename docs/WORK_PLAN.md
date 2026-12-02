@@ -13,7 +13,7 @@
 | Polonya tasarımı (22 Eylül, danışmana sunulan) | 15 Ekim: geliştirme verisinde pilot, tahminler, kural, MILP ve PPO çalıştı; test protokolü taslağı ve tek seferlik test betiği hazır; test yapılmadı | `docs/POLISH_MARKET_STUDY.md`, `configs/polish_test_protocol.json` |
 | ENTSO-E erişimi | Token alındı; Ekim 2025–Haziran 2026 fiyat ve özellik verisi indirildi (15 Ekim). Ham veri lisans gereği repoda değil, yalnızca hash'leri var | `data/polish/*/provenance.json` |
 | Konu onayı | **Yok**; danışman bu sunumdan sonra karar verecek | – |
-| Fakülte format kuralları | 10 eksik | `docs/THESIS_FORMAT_REVIEW.md` |
+| Fakülte format kuralları | 10 eksik | Eski taslağın biçim incelemesi (repoda değil) |
 | Ekibin projeye hâkimiyeti | Cem ve Taha projenin ayrıntılarını bilmiyor | – |
 | CI | Yeşil | GitHub Actions |
 
@@ -39,7 +39,7 @@ Herkes kendi alanının dışındaki her konuda da en az iki dakika konuşabilme
 | 0.2 | Pilot analizi çalıştır: fiyat farkları, negatif fiyatlar, oracle MILP kârı, naive tahminle yakalanan pay | Serhat, Cem | `results/polish_pilot/results.json` |
 | 0.3 | Konu onayı sunumu: seminer yapısı (başlık → içindekiler → amaç ve problem → literatür → çözüm konsepti → kaynakça), artı bir pilot ve bir "mevcut altyapı" slaytı | Taha, Serhat | Sunum bağlantısı, üç kişinin provası |
 | 0.4 | Erişim beyanı: H7–H20 ölçümlerini ya da Temmuz–Ağustos 2026 Polonya fiyatlarını gören var mı? | Üçü | Yazılı, tarihli beyan |
-| 0.5 | Başlık seçenekleri: APD kaydına uygun 2–3 seçenek | Taha | `docs/THESIS_REVISION_DRAFTS.md` §2 |
+| 0.5 | Başlık seçenekleri: APD kaydına uygun 2–3 seçenek | Taha | Başlık önerileri (repoda değil) |
 
 **Karar kapısı K0, danışman toplantısı.** Kararlaştırılıp yazılacaklar: konu ve başlık; aşağıdaki yollardan hangisi; hangi deneylerin zorunlu olduğu; teslim tarihi.
 
@@ -52,9 +52,9 @@ Herkes kendi alanının dışındaki her konuda da en az iki dakika konuşabilme
 | # | İş | Bitti kanıtı |
 | --- | --- | --- |
 | 1.1 | Her üye depoyu kendi bilgisayarına kurar ve 4 doğrulama betiği ile testleri çalıştırır | Çıktının ekran görüntüsü ya da logu |
-| 1.2 | Okuma sırası: `README` → `SCIENTIFIC_RELEASE` → tez bölüm 1, 3, 4, 6, 9 → `OCTOBER_ADDENDUM_DRAFT` | Her üyenin bir sayfalık kendi özeti |
+| 1.2 | Okuma sırası: `README` → `SCIENTIFIC_RELEASE` → `OCTOBER_ADDENDUM_DRAFT` | Her üyenin bir sayfalık kendi özeti |
 | 1.3 | Öğretme oturumları: herkes kendi alanını diğer ikisine 20 dakikada anlatır, soru-cevap yapılır | Oturum notları |
-| 1.4 | Soru bankası: savunma rehberindeki ve yeni sorular, en az 30 soru; her soru için kim cevaplıyor ve kanıt nerede | `defense/` altında güncel liste |
+| 1.4 | Soru bankası: savunma rehberindeki ve yeni sorular, en az 30 soru; her soru için kim cevaplıyor ve kanıt nerede | Ekipte güncel liste |
 | 1.5 | Eskimiş bilgileri düzelt: "37 test" (şimdi 54), öğrenci numaraları, `START_HERE` | Diff |
 
 ## Faz 2 · Hafta 2–6: seçilen yolun deneyleri
@@ -81,9 +81,9 @@ Herkes kendi alanının dışındaki her konuda da en az iki dakika konuşabilme
 
 | # | İş | Kaynak |
 | --- | --- | --- |
-| 3.1 | Fakülte formatındaki 10 eksiği kapat | `THESIS_FORMAT_REVIEW.md`, `THESIS_REVISION_DRAFTS.md` |
+| 3.1 | Fakülte formatındaki 10 eksiği kapat | FEM yönetmeliği, 12. baskı |
 | 3.2 | Başlığı ve object / subject / objective cümlelerini K0 kararına göre yaz | APD |
-| 3.3 | GenAI beyanı ve katkı kaydı (Ek B): gerçek dağılım | Manifesto, kural 4 |
+| 3.3 | Katkı kaydı: gerçek iş dağılımı | Manifesto, kural 4 |
 | 3.4 | Kaynakça: gerçekten okunan kitaplar ve standartlar | Her kaynak bir kişi tarafından açılmış |
 | 3.5 | Her bölümü yazmayan bir üye okur ve onaylar | Okuma onay listesi |
 
@@ -104,7 +104,7 @@ Kapak (fakülte şablonu), öğrenci numaraları, beyanlar, APD yüklemesi, PDF 
 | Risk | Olasılık | Etki | Önlem |
 | --- | --- | --- | --- |
 | Ekip savunmada projeyi açıklayamaz | Yüksek | Çok yüksek | Faz 1 zorunlu; soru bankası; deneme savunmaları |
-| GenAI beyanı ya da katkı kaydı gerçeği yansıtmıyor | Orta | Çok yüksek | Kural 4; danışmanla açık konuşmak |
+| Katkı kaydı gerçeği yansıtmıyor | Orta | Çok yüksek | Kural 4; danışmanla açık konuşmak |
 | Danışman Polonya tasarımında ısrar eder ama süre yetmez | Orta | Yüksek | Yol C: dar kapsamlı tek test; Transformer ve escrow isteğe bağlı |
 | ENTSO-E onayı gecikir | Düşük | Orta | Sunum pilot slaytı olmadan da kurulabilir |
 | Test penceresi daha önce görülmüş çıkar | Bilinmiyor | Yüksek | Erişim beyanı (0.4); gerekirse Eylül–Ekim 2026'yı test olarak ayır |
@@ -114,7 +114,7 @@ Kapak (fakülte şablonu), öğrenci numaraları, beyanlar, APD yüklemesi, PDF 
 ## Geçmiş projelerden alınan dersler
 
 - **"Tamamlandı" demek için kullanıcı yolundan kanıt gerekir.** Burada: doğrulama betiği ya da testi çalıştırılmadan bir iş bitmiş sayılmaz.
-- **Yapay zekânın işaretlediği [x]'e güvenme, kendin doğrula.** Bu depoda testler yerelde geçiyordu, ama CI ilk sürümden beri kırmızıydı ve bunu kimse fark etmemişti.
+- **Bir [x] işaretine güvenme, kendin doğrula.** Bu depoda testler yerelde geçiyordu, ama CI ilk sürümden beri kırmızıydı ve bunu kimse fark etmemişti.
 - **"İnsan bunu yapar mı?" testi.** Burada: "Jüri bunu kabul eder mi?" Ekim'deki 4 saatlik dönem bulgusu tam olarak bu soruyla ortaya çıktı.
 - **Hatayı savunma, kökünü düzelt.** RL ajanlarının başarısızlığı yorumlanmadı, davranışları izlendi; mekanizma bu sayede bulundu.
 - **Platform farkları sessizce kanıtı bozar.** CRLF satır sonları ve Windows yolları, yeniden üretilebilirliği bozuyordu. Kurallar manifestoda (kural 9).

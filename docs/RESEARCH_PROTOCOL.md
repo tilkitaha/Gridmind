@@ -32,7 +32,7 @@ Paired moving-block intervals are exploratory: only 14 days and six houses were 
 2. Use all eligible original households; select on coverage before outcomes. Replicating households into 50/100 agents is a synthetic scaling test.
 3. Freeze chronological and household splits, normalization, main metric, comparator, exclusions, stopping rule and training budget before a new final test.
 4. Implement physically constrained battery control, terminal state handling and deterministic/scenario MPC.
-5. Compare IPPO and MAPPO under equal information, constraints, training steps and five training seeds. A heuristic is not a trained AI baseline.
+5. Compare IPPO and MAPPO under equal information, constraints, training steps and five training seeds. A heuristic is not a trained learning baseline.
 6. Separate forecasting ablations from controller ablations; the current one-step forecast is not a day-ahead forecast.
 7. Evaluate paired daily outcomes and seed variation separately. Target at least 180 test days for an initial tail-cost analysis; nine tail-day equivalents at 95 percent remain limited.
 8. Compare a signed database audit record with a permissioned ledger under the same workload. Measure latency, fees, faults and governance; do not infer physical delivery from hashes.

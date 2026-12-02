@@ -40,6 +40,8 @@ MILP on the LEAR forecast earned 26.12 EUR/day more than MILP on yesterday's pri
 
 ![Cumulative profit by agent](cumulative_profit.png)
 
+*Source: own study based on ENTSO-E Transparency Platform day-ahead prices (12.1.D), bidding zone PL.*
+
 ## Timing of the schedules
 
 Every schedule entry records when it was made (`created_utc`) and its gate (`gate_utc`); every one was made before its gate. The push to GitHub adds an outside timestamp. For 12 of the 15 delivery days it came before the gate; for three it came later:
@@ -50,7 +52,7 @@ Every schedule entry records when it was made (`created_utc`) and its gate (`gat
 | October 30, 2026 | October 29, 09:24 | October 30, 10:06 | 964a99e |
 | November 9, 2026 | November 7, 18:24 | November 8, 12:26, before the prices of November 9 were published | 5500a58 |
 
-On October 28 and 30 only MILP on yesterday's prices and "do nothing" traded. To check that no schedule used the prices of its own delivery day, all 102 schedules were recomputed on November 9, 2026 from the price history up to the day before delivery: for every entry, the hash of that history, the hash of the forecast and all 96 power values matched the ledger exactly.
+On October 28 and 30 only MILP on yesterday's prices and "do nothing" traded. To check that no schedule used the prices of its own delivery day, all 102 schedules were recomputed on November 9, 2026 from the price history up to the day before delivery (`python lab/verify_live_schedules.py`): for every entry, the hash of that history, the hash of the forecast and all 96 power values matched the ledger exactly.
 
 ## Daily reports
 
@@ -76,4 +78,4 @@ On October 28 and 30 only MILP on yesterday's prices and "do nothing" traded. To
 - `../../data/polish/live/provenance.json`: SHA-256 of every downloaded price file.
 - ENTSO-E prices are not in this repository: their license does not allow redistribution. The public reports leave them out; anyone with an ENTSO-E token can download the same days and check them against the hashes.
 
-How the test and the desktop workbench work: [docs/GRIDMIND_LAB.md](../../docs/GRIDMIND_LAB.md).
+How the test and the desktop workbench work: [docs/GRIDMIND_LAB.md](../../docs/GRIDMIND_LAB.md); the code is in [lab/](../../lab/README.md). The rules for the ENTSO-E data: [docs/ENTSOE_DATA_USE.md](../../docs/ENTSOE_DATA_USE.md).

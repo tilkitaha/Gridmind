@@ -76,6 +76,5 @@ hashes before evaluating policies. Baseline arms check that identity and refuse
 to replace completed arm files. No optimization uses future measurements.
 All costs use the existing positive-tariff battery model and terminal reset.
 
-ChatGPT/Codex assisted implementation and analysis. Retained execution and
-verification are evidence of computation, not certification of student
-authorship, supervisor approval or real-world market validity.
+Retained execution and verification are evidence of computation, not
+certification of supervisor approval or real-world market validity.

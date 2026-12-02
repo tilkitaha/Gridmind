@@ -1,0 +1,9 @@
+line-length = 120
+target-version = "py312"
+extend-exclude = ["retired", "history"]
+
+[lint]
+select = ["E4", "E7", "E9", "F", "W", "I", "B", "BLE"]   # the thesis repository's defaults plus import order and bugbear
+
+[lint.isort]
+known-first-party = ["gridmind_lab", "gridmind_research"]

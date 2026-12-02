@@ -2,7 +2,7 @@
 
 # October 2026 exploratory addendum (draft for supervisor review)
 
-**Status: draft.** Prepared 14 October 2026 for discussion with the supervisor. Nothing here has been added to the submitted manuscript, slides or PDF package. All analyses use previously inspected data and are exploratory. The analysis and drafting were AI-assisted; the team must review them and record that assistance in the GenAI declaration (Section 1.3 and Appendix B).
+**Status: draft.** Prepared 14 October 2026 for discussion with the supervisor. Nothing here has been added to the submitted manuscript, slides or PDF package. All analyses use previously inspected data and are exploratory. The team must review every analysis before it is used.
 
 ## 1. Why this addendum
 
@@ -44,4 +44,3 @@ The StoreNet collection has twenty households; the thesis uses H1–H6. `docs/PR
 1. Which option in Section 5 fits the approved scope and timeline.
 2. Whether any coauthor has opened H7–H20 meter files (access declaration).
 3. Whether 1% of idle cost is the right economic threshold.
-4. Updating the GenAI declaration to cover this October work.

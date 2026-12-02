@@ -93,9 +93,10 @@ The trading part of the question is answered by the Polish day-ahead study, the 
 | `results/extension/` | Settlement records: receipts, signed SQLite database, timings |
 | `scripts/`, `research_tests/` | Experiment and verification scripts; 86 research tests |
 | [docs/thesis_figures/](docs/thesis_figures/) | Thesis figures (PNG, PDF) with their LaTeX blocks |
-| [docs/GRIDMIND_LAB.md](docs/GRIDMIND_LAB.md) | GridMind Lab, the desktop workbench that runs the simulations and the live test |
+| [lab/](lab/README.md) | GridMind Lab, the desktop workbench that runs the simulations, ran the live test, re-runs every experiment and exports the figures; method and screenshots in [docs/GRIDMIND_LAB.md](docs/GRIDMIND_LAB.md) |
+| [docs/ENTSOE_DATA_USE.md](docs/ENTSOE_DATA_USE.md) | How the ENTSO-E Terms of Use are applied: what is committed and what is not |
 | `data/` | StoreNet household data and the hashes of the ENTSO-E price files (no prices) |
-| `defense/`, other files in `docs/` | Earlier stages of the project (September–October 2026) |
+| Other files in `docs/` | Earlier stages of the project (September–October 2026) |
 
 ## Trading experiment: Polish day-ahead study
 
@@ -118,17 +119,6 @@ The same 64 energy transactions among six StoreNet households (H1–H6) are sett
 ## Earlier stages of the project (September–October 2026)
 
 Before the thesis was focused on the Polish day-ahead market, the project studied a six-household StoreNet community with multi-agent reinforcement learning and model-predictive control. These results are exploratory and are not part of the thesis results; they are kept for reproducibility.
-
-### Earlier thesis draft and defense package (September 2026)
-
-- [Complete PDF package: 124 pages](defense/GridMind_Complete_PDF_Package.pdf)
-- [80-page thesis](defense/GridMind_Thesis_Development.pdf)
-- [Scientific release addendum](defense/GridMind_Scientific_Addendum.pdf)
-- [Defense slides PDF](defense/GridMind_Defense.pdf) and [editable PowerPoint](defense/GridMind_Defense.pptx)
-- [Defense guide](defense/GridMind_Defense_Guide.pdf)
-- [Scientific release and decision gates](docs/SCIENTIFIC_RELEASE.md)
-
-Release packaging and descriptive synthesis updated September 30, 2026. The complete PDF includes the addendum, manuscript, slides and guide, with bookmarks. No new independent test was performed.
 
 ### Completed evidence
 
@@ -188,11 +178,11 @@ python scripts/verify_later_period.py
 
 Windows PowerShell uses `.venv\Scripts\Activate.ps1` and `$env:PYTHONPATH = "src"`.
 
-The Polish study needs the ENTSO-E prices, which cannot be redistributed: with your own ENTSO-E token, `scripts/fetch_entsoe_prices.py` downloads them and `scripts/verify_polish_data.py` checks every file against the committed hashes.
+The Polish study needs the ENTSO-E prices, which cannot be redistributed: with your own ENTSO-E token, `scripts/fetch_entsoe_prices.py` downloads them and `scripts/verify_polish_data.py` checks every file against the committed hashes ([ENTSO-E data use](docs/ENTSOE_DATA_USE.md)). With the prices on the computer, `python lab/verify_live_schedules.py` recomputes all 102 schedules of the live paper test.
 
 CI runs `ruff check .`, `pytest -q` and the research tests on every push, with CPU-only PyTorch.
 
-See [original reproduction](docs/EXTENSION_REPRODUCTION.md), [follow-up reproduction](docs/ABLATION_REPRODUCTION.md), [Polish study](docs/POLISH_MARKET_STUDY.md), and [defense materials](defense/START_HERE.md). Training and forecast reruns replace their own result directories; preserve an unchanged archive first. Verification scripts only read retained records.
+See [original reproduction](docs/EXTENSION_REPRODUCTION.md), [follow-up reproduction](docs/ABLATION_REPRODUCTION.md), [Polish study](docs/POLISH_MARKET_STUDY.md). Training and forecast reruns replace their own result directories; preserve an unchanged archive first. Verification scripts only read retained records.
 
 ## Evidence boundary
 
@@ -204,8 +194,8 @@ See [original reproduction](docs/EXTENSION_REPRODUCTION.md), [follow-up reproduc
 
 ## Sources and license
 
-ENTSO-E Transparency Platform, day-ahead prices (12.1.D), bidding zone PL. The prices may be used but not redistributed, so the repository keeps only their SHA-256 hashes and the scripts that download them.
+ENTSO-E Transparency Platform, day-ahead prices (12.1.D), bidding zone PL, used under the platform's Terms of Use of 29 March 2023. Day-ahead prices are not on ENTSO-E's list of data for free re-use (18 October 2023), so the repository keeps only their SHA-256 hashes, derived results and the scripts that download them; see [ENTSO-E data use](docs/ENTSOE_DATA_USE.md).
 
 Trivedi, Bahloul, Saif, Patra and Khadem (2024), Comprehensive Dataset on Electrical Load Profiles for Energy Community in Ireland, Scientific Data 11, 621. [Paper](https://doi.org/10.1038/s41597-024-03454-2). [Collection](https://doi.org/10.6084/m9.figshare.c.6829134). The retained source metadata specify CC0; the bundled CSV is a derived subset. `scripts/rebuild_data.py` checks original hashes if public downloads are accessible. The September 28, 2026 download succeeded and all six original file hashes matched. Both the original subset and full-year processed input are included; raw file identifiers and CC0 provenance remain in the manifest.
 
-`src/app` is a legacy API scaffold and is not the research controller. Product plans in `docs/archive` are historical. Software retains its MIT license; source data have their own license.
+`src/app` is a legacy API scaffold and is not the research controller. The MIT license covers the software only; ENTSO-E and StoreNet data keep their own terms.

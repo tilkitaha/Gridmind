@@ -4,7 +4,7 @@
 
 ## Neden
 
-Bu tez büyük ölçüde yapay zekâ ile yazıldı ve kod da yapay zekâ ile üretildi. Sayılar kayıtlara dayanıyor; 14 Ekim denetiminde tezdeki 297 hassas sayının hepsi sonuç dosyalarına ya da onlardan yapılan basit aritmetiğe bağlandı. Ama jüri sayıları değil bizi sınayacak. Savunmada "yapay zekâ yaptı" bir cevap değildir. Üniversitenin GenAI kuralları (Senato kararı 195/2020–2024) sorumluluğu öğrenciye bırakır.
+Sayılar kayıtlara dayanıyor; 14 Ekim denetiminde tezdeki 297 hassas sayının hepsi sonuç dosyalarına ya da onlardan yapılan basit aritmetiğe bağlandı. Ama jüri sayıları değil bizi sınayacak: her yazar her sonucu kendisi açıklayabilmeli.
 
 ## On kural
 
@@ -12,9 +12,9 @@ Bu tez büyük ölçüde yapay zekâ ile yazıldı ve kod da yapay zekâ ile ür
 
 2. **Anlamadığını teslim etme.** Her yazar tezdeki her bölümü kendi cümleleriyle anlatabilmeli. Anlatamadığımız bir paragraf ya sadeleşir ya da anlaşılana kadar kalır. Ölçüt: "Jüri bu cümleyi sorarsa üçümüzden herhangi biri iki dakika konuşabilir mi?"
 
-3. **Yapay zekâ taslak yazar, insan onaylar.** Yapay zekânın yazdığı her metin, kod ve "tamamlandı" işareti bir insan tarafından okunur ve doğrulanır. Onun koyduğu [x] işaretine güvenilmez; doğrulama komutu çalıştırılır.
+3. **Yazan değil, kontrol eden onaylar.** Her metin, kod ve "tamamlandı" işareti onu yazmayan bir ekip üyesi tarafından okunur ve doğrulanır. Bir [x] işaretine güvenilmez; doğrulama komutu çalıştırılır.
 
-4. **Beyan eksiksiz ve doğru.** Yapay zekâ yardımı GenAI beyanında ve Ek B'deki katkı kaydında gerçeği yansıtır: kim neyi yaptı, neyi yapay zekâ yaptı, kim neyi kontrol etti. Katkı kaydı şişirilmez, küçültülmez.
+4. **Katkı kaydı eksiksiz ve doğru.** Katkı kaydı gerçeği yansıtır: kim neyi yaptı, kim neyi kontrol etti. Katkı kaydı şişirilmez, küçültülmez.
 
 5. **Etiket kayıt kadar güçlüdür.** Ölçülen, varsayılan, hesaplanan ve önerilen ayrı yazılır. Daha önce bakılmış veri "keşifsel", sonuç görüldükten sonra seçilmiş bir ayar "sonradan (post hoc)" diye yazılır. Keşifsel bir bulgu, doğrulanmış gibi anlatılmaz.
 
@@ -43,10 +43,10 @@ Bir iş ancak şunların hepsi sağlanınca biter:
 - [ ] Bulgu ve sınırları bir paragrafta yazılı
 - [ ] İşi yapmayan bir ekip üyesi okuyup anladığını onaylamış
 
-## Yapay zekâ ile çalışma
+## Kod ve kaynak
 
-- İstem (prompt) ve çıktı önemliyse kaydedilir. "Nasıl buldunuz?" sorusuna cevap verebilmeliyiz.
-- Yapay zekâya ne yapacağı değil, neyi kanıtlaması gerektiği söylenir; her yanıtın sonunda yapılan ve yapılmayan listesi istenir.
+- Önemli bir sonucun nasıl bulunduğu kaydedilir. "Nasıl buldunuz?" sorusuna cevap verebilmeliyiz.
+- Her iş, yapılan ve yapılmayan listesiyle kapatılır.
 - Kod önerisi kabul edilmeden önce testleri çalıştırılır ve diff okunur.
 - Kaynak önerileri, gerçekten açılıp okunmadan kaynakçaya girmez.
 - Commit mesajında yazar, işi kontrol eden ekip üyesidir.

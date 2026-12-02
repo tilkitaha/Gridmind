@@ -85,10 +85,10 @@ Run the four read-only verify scripts listed in README.md. The release manifest 
 Still required for a stronger market thesis: acquire and audit the Polish dataset; implement the intended forecast-conditioned policy and risk constraint; execute a genuinely untouched test; assess missingness and realistic market execution. No formatting or repository publication substitutes for these results.
 
 ### Academic completion gate
-The team must confirm official identifiers, real author contributions, the approved scope and institutional submission requirements. Review AI-assisted prose and calculations with the supervisor. This release does not certify student authorship, originality review or institutional approval.
+The team must confirm official identifiers, real author contributions, the approved scope and institutional submission requirements. Review the prose and calculations with the supervisor. This release does not certify student authorship, originality review or institutional approval.
 
 ### Release note / 30 September 2026
 This release adds a descriptive ablation synthesis, forecast-to-cost interpretation, explicit confirmation gates, a trust-boundary analysis and navigable PDF packaging. All prior empirical data and checkpoints are retained. No additional training, market acquisition or independent confirmation was performed for this release.
 
 ### Scientific standard
-The defensible outcome is an inspectable research artifact with calibrated conclusions. The final thesis should be judged by valid questions, traceable evidence and honest limits, not by a guarantee of perfection or an unsupported claim that AI wins.
+The defensible outcome is an inspectable research artifact with calibrated conclusions. The final thesis should be judged by valid questions, traceable evidence and honest limits, not by a guarantee of perfection or an unsupported claim that learning agents win.

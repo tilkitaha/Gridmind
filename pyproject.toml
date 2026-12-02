@@ -33,3 +33,7 @@ extend-exclude = [
   "src/gridmind_research/forecast_control.py",
   "src/gridmind_research/polish_market.py",
 ]
+
+[tool.pytest.ini_options]
+# lab/tests need PySide6 and local ENTSO-E files, so they run on the team computer (see lab/README.md)
+testpaths = ["tests", "research_tests"]

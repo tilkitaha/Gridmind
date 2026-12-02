@@ -12,6 +12,8 @@ from pathlib import Path
 from gridmind_research.polish_market import BESS
 from gridmind_research.polish_pilot import load_days, pilot, summarize
 
+RAW_PRICE_COLUMNS = ['mean_eur_mwh', 'min_eur_mwh', 'max_eur_mwh']
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -31,7 +33,9 @@ def main():
         raise SystemExit('No valid days in range')
     out.mkdir(parents=True, exist_ok=True)
     daily = pilot(prices)
-    daily.to_csv(out / 'daily.csv', index=False, lineterminator='\n')
+    # Daily mean, minimum and maximum prices are ENTSO-E values, which may not be redistributed
+    # (docs/ENTSOE_DATA_USE.md); the committed file keeps the derived spread, counts and profits.
+    daily.drop(columns=RAW_PRICE_COLUMNS).to_csv(out / 'daily.csv', index=False, lineterminator='\n')
     monthly = daily.assign(month=daily.day.str[:7]).groupby('month')[
         ['spread_eur_mwh', 'oracle_eur', 'naive_d1_eur', 'naive_d7_eur']].mean()
     monthly.to_csv(out / 'monthly_means.csv', lineterminator='\n')
